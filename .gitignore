@@ -1,0 +1,14 @@
+# Visual Studio ile ilgili geçici ve binary dosyalar
+.vs/
+*.vcxproj*
+*.sln
+build/
+bin/
+lib/
+CMakeFiles/
+CMakeCache.txt
+*.obj
+*.pdb
+*.exe
+*.dll
+*.lib
