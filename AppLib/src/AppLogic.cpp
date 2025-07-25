@@ -5,6 +5,8 @@
 #include "CoreLib/Logger.h"
 
 void AppLib::AppLogic::Run() {
-    int result = MathLib::Calculator::Add(3, 4);
+    MathLib::Calculator calc;
+    int result = calc.Add(3, 4);
     CoreLib::Logger::Log("Result: " + std::to_string(result));
 }
+
