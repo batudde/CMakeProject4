@@ -6,6 +6,7 @@ include(FetchContent)
 FetchContent_Declare(
   googletest
   URL  https://github.com/google/googletest/archive/release-1.12.1.zip
+  DOWNLOAD_EXTRACT_TIMESTAMP TRUE   # ? bu satýr eklendi
 )
 # GoogleTest kaynaklarýný indir, derle ve gtest / gtest_main hedeflerini kullanýlabilir kýl
 FetchContent_MakeAvailable(googletest)
