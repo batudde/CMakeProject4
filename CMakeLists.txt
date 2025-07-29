@@ -6,6 +6,9 @@ project(ModularProject)
 # DLL üretimi için gerekli ayar
 set(CMAKE_WINDOWS_EXPORT_ALL_SYMBOLS ON)
 
+# gtest için ayar
+set(CTEST_USE_DEFAULT_TEST_OUTPUT TRUE)
+
 # Her alt dizini ekle
 enable_testing()
 add_subdirectory(TestLib)
