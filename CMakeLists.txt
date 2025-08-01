@@ -3,7 +3,7 @@
 cmake_minimum_required(VERSION 3.16)
 project(ModularProject)
 
-# DLL üretimi için gerekli ayar
+# DLL üretimi için gerekli ayar #commit denemek icin yorum satiri
 set(CMAKE_WINDOWS_EXPORT_ALL_SYMBOLS ON)
 
 # gtest için ayar
